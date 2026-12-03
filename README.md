@@ -8,6 +8,8 @@ I build websites and web apps for everyday tasks, from browsing a grocery catalo
 
 | Project | Try it |
 | --- | --- |
+| [AI IT Support Ticket Assistant](https://rovm-it-support.netlify.app/) | Submit a sample ticket, see how the triage rules classify it, and follow it through assignment and resolution. |
+| [PSE Signal Lab](https://rovm.netlify.app/apps/pse-signal-lab/) | Explore Philippine stock data, backtest a strategy, and practice with paper trades. |
 | [Farm2Home](https://farm2homemp2.netlify.app/) | Build a grocery basket and try the demo checkout. |
 | [MERS WonderCare](https://enhanceminiprojectone.netlify.app/) | Explore the preschool’s facilities and admissions information. |
 | [Clinic Care](https://rmartin20xx.github.io/clinic_care_system/) | Walk through a clinic visit using fictional patient records. |
