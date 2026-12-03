@@ -1,0 +1,16 @@
+# Richard Oliver Martin
+
+I build websites and web apps for everyday tasks, from browsing a grocery catalogue to finding a student record. My projects use JavaScript, PHP, and MySQL. I’m also learning how to use AI tools to review and improve my work.
+
+[Visit my portfolio](https://rovm.netlify.app/) · [Read my résumé](https://rovm.netlify.app/resume/)
+
+## Selected projects
+
+| Project | Try it |
+| --- | --- |
+| [Farm2Home](https://farm2homemp2.netlify.app/) | Build a grocery basket and try the demo checkout. |
+| [MERS WonderCare](https://enhanceminiprojectone.netlify.app/) | Explore the preschool’s facilities and admissions information. |
+| [Clinic Care](https://rmartin20xx.github.io/clinic_care_system/) | Walk through a clinic visit using fictional patient records. |
+| [Student Records](https://rovm.netlify.app/apps/student-records/) | Search, sort, and edit a sample student directory. |
+
+I also build browser games. Try [Tic Tac Toe](https://rovm.netlify.app/games/tic-tac-toe/) against a friend or the computer, or play [Snake Arcade](https://rovm.netlify.app/games/snake/) with touch or keyboard controls.
